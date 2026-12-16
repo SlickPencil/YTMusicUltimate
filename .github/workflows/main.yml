@@ -55,7 +55,7 @@ jobs:
           fi
 
       - name: Install Dependencies
-        run: brew install make ldid
+        run: brew install make ldid || true
 
       - name: Set PATH environment variables
         run: |
